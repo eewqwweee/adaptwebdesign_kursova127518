@@ -1,0 +1,494 @@
+
+<!doctype html>
+<html lang="bg">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Контакти — TechZone</title>
+
+    <!-- Bootstrap 5.3.3 -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Основные стили проекта -->
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Шапка сайта и навигация -->
+    <header class="site-header sticky-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <!-- Логотип -->
+                <a class="brand" href="index.html">
+                    <span class="brand-mark">T</span>
+                    TechZone
+                </a>
+
+                <!-- Кнопка мобильного меню -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNav"
+                    aria-label="Отвори менюто"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Основное меню -->
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                Начало
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">
+                                За нас
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contacts.html">
+                                Контакти
+                            </a>
+                        </li>
+
+                    </ul>
+                    <div class="d-flex flex-wrap gap-2 ms-lg-3 mt-2 mt-lg-0">
+                        <button class="btn btn-outline-primary btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#loginModal">
+                            Вход
+                        </button>
+                        <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#profileModal">
+                            Моят профил
+                        </button>
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm ms-lg-3" type="button" data-bs-toggle="modal" data-bs-target="#cartModal"><i class="bi bi-bag me-1"></i>Количка <span class="badge text-bg-primary" id="cartCount">0</span></button>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Основное содержимое страницы -->
+    <main class="section-pad">
+        <div class="container">
+
+            <!-- Хлебные крошки -->
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="index.html">Начало</a>
+                    </li>
+
+                    <li
+                        class="breadcrumb-item active"
+                        aria-current="page"
+                    >
+                        Контакти
+                    </li>
+                </ol>
+            </nav>
+
+            <!-- Заголовок страницы -->
+            <div class="mb-4">
+                <span class="eyebrow">
+                    На разположение сме
+                </span>
+
+                <h1 class="section-title mt-2">
+                    Свържи се с нас
+                </h1>
+
+                <p class="section-subtitle">
+                    Задай въпрос за продукт, доставка или избор на техника.
+                </p>
+            </div>
+
+
+            <!-- Информация за контакт и форма -->
+            <div class="row g-4">
+
+                <!-- Левая колонка: контактная информация -->
+                <section class="col-12 col-lg-5">
+                    <div class="content-panel h-100">
+
+                        <h2 class="h4 fw-bold mb-4">
+                            Информация за контакт
+                        </h2>
+
+                        <!-- Адрес -->
+                        <div class="benefit-card">
+                            <span class="category-icon">
+                                <i class="bi bi-geo-alt"></i>
+                            </span>
+
+                            <div>
+                                <h3>Адрес</h3>
+                                <p>Варна, България</p>
+                            </div>
+                        </div>
+
+                        <!-- Телефон -->
+                        <div class="benefit-card">
+                            <span class="category-icon">
+                                <i class="bi bi-telephone"></i>
+                            </span>
+
+                            <div>
+                                <h3>Телефон</h3>
+
+                                <p>
+                                    <a href="tel:+359000000000">
+                                        +359 00 000 000
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Имейл -->
+                        <div class="benefit-card">
+                            <span class="category-icon">
+                                <i class="bi bi-envelope"></i>
+                            </span>
+
+                            <div>
+                                <h3>Имейл</h3>
+
+                                <p>
+                                    <a href="mailto:info@techzone.example">
+                                        info@techzone.example
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Работно време -->
+                        <div class="benefit-card">
+                            <span class="category-icon">
+                                <i class="bi bi-clock"></i>
+                            </span>
+
+                            <div>
+                                <h3>Работно време</h3>
+
+                                <p>
+                                    Понеделник — петък, 09:00–18:00
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+
+                <!-- Правая колонка: форма обратной связи -->
+                <section class="col-12 col-lg-7">
+                    <div class="content-panel">
+
+                        <h2 class="h4 fw-bold mb-4">
+                            Форма за връзка
+                        </h2>
+
+                        <form id="contactForm">
+
+                            <div class="row g-3">
+
+                                <!-- Поле имени -->
+                                <div class="col-12 col-md-6">
+                                    <label
+                                        class="form-label"
+                                        for="name"
+                                    >
+                                        Име
+                                    </label>
+
+                                    <input
+                                        class="form-control"
+                                        id="name"
+                                        name="name"
+                                        required
+                                        placeholder="Как да се обръщаме към теб?"
+                                    >
+                                </div>
+
+                                <!-- Поле электронной почты -->
+                                <div class="col-12 col-md-6">
+                                    <label
+                                        class="form-label"
+                                        for="email"
+                                    >
+                                        Имейл
+                                    </label>
+
+                                    <input
+                                        class="form-control"
+                                        id="email"
+                                        name="email"
+                                        type="email"
+                                        required
+                                        placeholder="name@example.com"
+                                    >
+                                </div>
+
+                                <!-- Тема на съобщението -->
+                                <div class="col-12">
+                                    <label
+                                        class="form-label"
+                                        for="subject"
+                                    >
+                                        Тема на съобщението
+                                    </label>
+
+                                    <input
+                                        class="form-control"
+                                        id="subject"
+                                        name="subject"
+                                        required
+                                        placeholder="Например въпрос за продукт"
+                                    >
+                                </div>
+
+                                <div class="col-12">
+                                    <label
+                                        class="form-label"
+                                        for="message"
+                                    >
+                                        Съобщение
+                                    </label>
+
+                                    <textarea
+                                        class="form-control"
+                                        id="message"
+                                        name="message"
+                                        rows="5"
+                                        required
+                                        placeholder="Напиши въпроса си"
+                                    ></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button
+                                        class="btn btn-primary"
+                                        type="submit"
+                                    >
+                                        Изпрати съобщение
+                                        <i class="bi bi-send ms-2"></i>
+                                    </button>
+
+                                    <p class="form-text mt-2 mb-0">
+                                        Демонстрационна форма:
+                                        изпращането на съобщения не е активирано.
+                                    </p>
+                                </div>
+
+                            </div>
+                        </form>
+
+                    </div>
+                </section>
+
+            </div>
+            </section>
+
+        </div>
+    
+    <section class="section-pad pt-0">
+        <div class="container">
+            <iframe
+                class="w-100 rounded border"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=27.87%2C43.20%2C27.98%2C43.25&amp;layer=mapnik&amp;marker=43.2141%2C27.9147"
+                title="Карта на Варна, България"
+                height="320"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+        </div>
+    </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="row g-4">
+
+              
+                <div class="col-12 col-md-5">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark">T</span>
+                        TechZone
+                    </a>
+
+                    <p class="text-secondary mt-3">
+                        Технологии за твоите идеи.
+                    </p>
+                </div>
+
+            
+                <div class="col-6 col-md-3">
+                    <h2>Навигация</h2>
+
+                    <div class="footer-links">
+                        <a href="index.html">Начало</a>
+                        <a href="catalog.html">Каталог</a>
+                        <a href="about.html">За нас</a>
+                    </div>
+                </div>
+
+           
+                <div class="col-6 col-md-4">
+                    <h2>Контакти</h2>
+
+                    <div class="footer-links">
+                        <a href="tel:+359000000000">
+                            +359 00 000 000
+                        </a>
+
+                        <a href="mailto:info@techzone.example">
+                            info@techzone.example
+                        </a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-facebook me-1"></i> Facebook
+                        </a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-instagram me-1"></i> Instagram
+                        </a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-youtube me-1"></i> YouTube
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 TechZone · Андрей Стадниченко
+            </div>
+
+        </div>
+    </footer>
+
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+        <div id="formToast" class="toast">
+            <div class="toast-body">
+                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                Спасибо! Форма заполнена.
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="loginModalLabel">Вход в профила</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Затвори"></button>
+                </div>
+                <form id="loginForm">
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label class="form-label" for="loginEmail">Имейл адрес</label>
+                            <input class="form-control" type="email" id="loginEmail" name="email" autocomplete="email" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="loginPassword">Парола</label>
+                            <input class="form-control" type="password" id="loginPassword" name="password" autocomplete="current-password" required>
+                        </div>
+                        <p class="form-text mt-3 mb-0">Демонстрационен вход за учебния проект.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-primary" type="submit">Вход</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="profileModal" tabindex="-1" aria-labelledby="profileModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="profileModalLabel">Редактиране на профила</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Затвори"></button>
+                </div>
+                <form id="profileForm">
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label class="form-label" for="profileName">Име и фамилия</label>
+                            <input class="form-control" type="text" id="profileName" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="profileEmail">Имейл адрес</label>
+                            <input class="form-control" type="email" id="profileEmail" name="email" autocomplete="email" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="profilePhone">Телефон</label>
+                            <input class="form-control" type="tel" id="profilePhone" name="phone" autocomplete="tel">
+                        </div>
+                        <p class="small text-success mt-3 mb-0" id="profileStatus" role="status"></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-primary" type="submit">Запази промените</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content"><div class="modal-header">
+                <h2 class="modal-title fs-5" id="cartModalLabel">Твоята количка</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Затвори"></button>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems">
+                    <p class="text-secondary mb-0">Количката е празна.</p>
+                </div>
+                <div class="d-flex justify-content-between border-top mt-3 pt-3 fw-bold">
+                    <span>Общо</span>
+                    <span id="cartTotal">0 €</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Продължи пазаруването</button>
+                <a class="btn btn-primary" href="contacts.html">Завърши поръчката</a>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

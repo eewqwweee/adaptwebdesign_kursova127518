@@ -1,0 +1,614 @@
+
+<!doctype html>
+<html lang="bg">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Каталог — TechZone</title>
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet"
+    >
+
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Шапка сайта и навигация -->
+    <header class="site-header sticky-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <a class="brand" href="index.html">
+                    <span class="brand-mark">T</span>
+                    TechZone
+                </a>
+
+                <!-- Кнопка мобильного меню -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNav"
+                    aria-label="Отвори менюто"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Основное меню -->
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                Начало
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="catalog.html">
+                                Каталог
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">
+                                За нас
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html">
+                                Контакти
+                            </a>
+                        </li>
+
+                    </ul>
+                    <div class="d-flex flex-wrap gap-2 ms-lg-3 mt-2 mt-lg-0">
+                        <button class="btn btn-outline-primary btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#loginModal">
+                            Вход
+                        </button>
+                        <button class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="modal" data-bs-target="#profileModal">
+                            Моят профил
+                        </button>
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm ms-lg-3" type="button" data-bs-toggle="modal" data-bs-target="#cartModal"><i class="bi bi-bag me-1"></i>Количка <span class="badge text-bg-primary" id="cartCount">0</span></button>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Основа страницыф -->
+    <main class="section-pad">
+        <div class="container">
+
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">
+                        <a href="index.html">Начало</a>
+                    </li>
+
+                    <li
+                        class="breadcrumb-item active"
+                        aria-current="page"
+                    >
+                        Каталог
+                    </li>
+                </ol>
+            </nav>
+
+            <!-- Заголовок страницы -->
+            <div class="mb-4">
+                <span class="eyebrow">
+                    Асортиментът на TechZone
+                </span>
+
+                <h1 class="section-title mt-2">
+                    Каталог с продукти
+                </h1>
+
+                <p class="section-subtitle">
+                    Избери категория или намери желаното устройство.
+                </p>
+            </div>
+
+
+            <!-- Фильтры -->
+            <div class="row g-4">
+
+
+                <aside class="col-12 col-lg-3">
+                    <div class="filter-panel">
+
+                        <h2>Филтри</h2>
+
+                        <div class="filter-group">
+
+                            <h3>Категории</h3>
+
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input catalog-filter"
+                                    type="checkbox"
+                                    value="Компютри"
+                                    id="c1"
+                                >
+
+                                <label
+                                    class="form-check-label"
+                                    for="c1"
+                                >
+                                    Компютри
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input catalog-filter"
+                                    type="checkbox"
+                                    value="Лаптопи"
+                                    id="c2"
+                                >
+
+                                <label
+                                    class="form-check-label"
+                                    for="c2"
+                                >
+                                    Лаптопи
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input catalog-filter"
+                                    type="checkbox"
+                                    value="Компоненти"
+                                    id="c3"
+                                >
+
+                                <label
+                                    class="form-check-label"
+                                    for="c3"
+                                >
+                                    Компоненти
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input catalog-filter"
+                                    type="checkbox"
+                                    value="Монитори"
+                                    id="c4"
+                                >
+
+                                <label
+                                    class="form-check-label"
+                                    for="c4"
+                                >
+                                    Монитори
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input
+                                    class="form-check-input catalog-filter"
+                                    type="checkbox"
+                                    value="Периферия"
+                                    id="c5"
+                                >
+
+                                <label
+                                    class="form-check-label"
+                                    for="c5"
+                                >
+                                    Периферия
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <div class="filter-group">
+
+                            <h3>Производител</h3>
+
+                            <div class="form-check">
+                                <input class="form-check-input catalog-maker" type="checkbox" value="Lenovo" id="m1">
+
+                                <label
+                                    class="form-check-label"
+                                    for="m1"
+                                >
+                                    Lenovo
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input catalog-maker" type="checkbox" value="ASUS" id="m2">
+
+                                <label
+                                    class="form-check-label"
+                                    for="m2"
+                                >
+                                    ASUS
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input catalog-maker" type="checkbox" value="TechZone" id="m3">
+
+                                <label
+                                    class="form-check-label"
+                                    for="m3"
+                                >
+                                    TechZone
+                                </label>
+                            </div>
+
+                        </div>
+
+
+                    
+                        <div class="filter-group">
+
+                            <label
+                                class="form-label fw-semibold"
+                                for="priceRange"
+                            >
+                                Максимална цена:
+                                <span id="priceValue">2000</span> €
+                            </label>
+
+                            <input
+                                class="form-range"
+                                type="range"
+                                min="100"
+                                max="2000"
+                                value="2000"
+                                id="priceRange"
+                            >
+
+                        </div>
+
+                    
+                        <button
+                            class="btn btn-outline-secondary btn-sm"
+                            id="resetFilters"
+                        >
+                            Изчисти филтрите
+                        </button>
+
+                    </div>
+                </aside>
+
+
+                <!-- Основная область каталога -->
+                <section class="col-12 col-lg-9">
+
+                  
+                    <div
+                        class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3"
+                    >
+                        <span class="text-secondary small">
+                            Продукти в каталога
+                        </span>
+
+                        <select
+                            class="form-select form-select-sm w-auto"
+                            aria-label="Сортиране"
+                        >
+                            <option>Първо популярните</option>
+                            <option>Първо най-евтините</option>
+                            <option>Първо най-скъпите</option>
+                        </select>
+                    </div>
+
+
+                   
+                    <div
+                        class="row row-cols-2 row-cols-md-2 row-cols-xl-3 g-3"
+                        id="catalogGrid"
+                    >
+
+                        <!-- Товар1-->
+                        <div
+                            class="col catalog-item"
+                            data-category="Компютри"
+                            data-manufacturer="TechZone"
+                            data-price="1249"
+                        >
+                            <article class="card product-card">
+
+                                <img loading="lazy" decoding="async" src="https://empoweredpc.com/cdn/shop/files/PanoramaXL_AIO_DawnPro_Aqua.jpg?v=1757340533" width ="300" heigth = "300" alt="Снимка на продукта" class="img-fluid">
+
+                                <div class="product-body">
+
+                                    <span class="product-meta">
+                                        Компютри · TechZone
+                                    </span>
+
+                                    <h3 class="mt-1">
+                                        Компютър TechZone Start
+                                    </h3>
+
+                                    <p class="small text-secondary">
+                                        Универсална конфигурация за дома и учене.
+                                    </p>
+
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="product-price">
+                                            1 249 €
+                                        </span>
+
+                                        <a
+                                            class="btn btn-outline-primary btn-sm"
+                                            href="product.html"
+                                        >
+                                            Научете повече
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </article>
+                        </div>
+
+
+                        <!-- Товар2 -->
+                        <div
+                            class="col catalog-item"
+                            data-category="Лаптопи"
+                            data-manufacturer="Lenovo"
+                            data-price="749"
+                        >
+                            <article class="card product-card">
+
+                                <img loading="lazy" decoding="async" src="https://api.technopolis.bg/medias/Product-details-main-513678.jpg?context=bWFzdGVyfHJvb3R8MjA4NTU1fGltYWdlL2pwZWd8YUdaaUwyaG1OeTgyTWprME9USXhORE0xTlRRNE5pOVFjbTlrZFdOMExXUmxkR0ZwYkhNdGJXRnBibDgxTVRNMk56Z3VhbkJufDY1NmQ4NTkxMzJiMWFkM2RmYzQ2ODgwN2I5MTdhMzEwMDExNjZlYWFkMjE3NWRiODk5OWUwZDk0MTg1M2JiMGY" class="img-fluid">
+
+                                <div class="product-body">
+
+                                    <span class="product-meta">
+                                        Лаптопи · Lenovo
+                                    </span>
+
+                                    <h3 class="mt-1">
+                                        Lenovo IdeaPad 15
+                                    </h3>
+
+                                    <p class="small text-secondary">
+                                        Практичен лаптоп за всеки ден.
+                                    </p>
+
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="product-price">
+                                            749 €
+                                        </span>
+
+                                        <a
+                                            class="btn btn-outline-primary btn-sm"
+                                            href="product1.html"
+                                        >
+                                            Научете повече
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </article>
+                        </div>
+
+
+                        <!-- Товар3 -->
+                        <div
+                            class="col catalog-item"
+                            data-category="Компоненти"
+                            data-manufacturer="ASUS"
+                            data-price="629"
+                        >
+                            <article class="card product-card">
+
+                                <img loading="lazy" decoding="async" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmAE4VGt-ey_V45D7rMDMuXgIpGRJrmmxPCrMmpP32cchTdNcpfVUsaJN&s=10" alt="Снимка на продукта" class="img-fluid">
+
+                                <div class="product-body">
+
+                                    <span class="product-meta">
+                                        Компоненти · ASUS
+                                    </span>
+
+                                    <h3 class="mt-1">
+                                        Видеокарта GeForce RTX 5060
+                                    </h3>
+
+                                    <p class="small text-secondary">
+                                        Графична карта за игри и творчески задачи.
+                                    </p>
+
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="product-price">
+                                            629 €
+                                        </span>
+
+                                        <a
+                                            class="btn btn-outline-primary btn-sm"
+                                            href="product2.html"
+                                        >
+                                            Научете повече
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </article>
+                        </div>
+
+                    <p
+                        class="d-none text-center text-secondary mt-4"
+                        id="emptyCatalog"
+                    >
+                        Няма продукти по избраните критерии.
+                    </p>
+
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- Логотип и описание -->
+                <div class="col-12 col-md-5">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark">T</span>
+                        TechZone
+                    </a>
+
+                    <p class="text-secondary mt-3">
+                        Технологии за твоите идеи.
+                    </p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h2>Навигация</h2>
+
+                    <div class="footer-links">
+                        <a href="index.html">Начало</a>
+                        <a href="catalog.html">Каталог</a>
+                        <a href="about.html">За нас</a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4">
+                    <h2>Контакти</h2>
+
+                    <div class="footer-links">
+                        <a href="contacts.html">
+                            Варна, България
+                        </a>
+
+                        <a href="tel:+359000000000">
+                            +359 00 000 000
+                        </a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-facebook me-1"></i> Facebook
+                        </a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-instagram me-1"></i> Instagram
+                        </a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-youtube me-1"></i> YouTube
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 TechZone · Андрей Стадниченко
+            </div>
+
+        </div>
+    </footer>
+
+
+   <!-- js Миодал окно -->
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="loginModalLabel">Вход в профила</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Затвори"></button>
+                </div>
+                <form id="loginForm">
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label class="form-label" for="loginEmail">Имейл адрес</label>
+                            <input class="form-control" type="email" id="loginEmail" name="email" autocomplete="email" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="loginPassword">Парола</label>
+                            <input class="form-control" type="password" id="loginPassword" name="password" autocomplete="current-password" required>
+                        </div>
+                        <p class="form-text mt-3 mb-0">Демонстрационен вход за учебния проект.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-primary" type="submit">Вход</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="profileModal" tabindex="-1" aria-labelledby="profileModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="profileModalLabel">Редактиране на профила</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Затвори"></button>
+                </div>
+                <form id="profileForm">
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label class="form-label" for="profileName">Име и фамилия</label>
+                            <input class="form-control" type="text" id="profileName" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label" for="profileEmail">Имейл адрес</label>
+                            <input class="form-control" type="email" id="profileEmail" name="email" autocomplete="email" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="profilePhone">Телефон</label>
+                            <input class="form-control" type="tel" id="profilePhone" name="phone" autocomplete="tel">
+                        </div>
+                        <p class="small text-success mt-3 mb-0" id="profileStatus" role="status"></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-primary" type="submit">Запази промените</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content"><div class="modal-header">
+                <h2 class="modal-title fs-5" id="cartModalLabel">Твоята количка</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Затвори"></button>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems">
+                    <p class="text-secondary mb-0">Количката е празна.</p>
+                </div>
+                <div class="d-flex justify-content-between border-top mt-3 pt-3 fw-bold">
+                    <span>Общо</span>
+                    <span id="cartTotal">0 €</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Продължи пазаруването</button>
+                <a class="btn btn-primary" href="contacts.html">Завърши поръчката</a>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
